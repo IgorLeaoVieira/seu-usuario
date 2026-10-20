@@ -43,7 +43,6 @@ Sou estudante de tecnologia com foco em programação, inteligência artificial 
 Construir uma carreira sólida em tecnologia, com foco em infraestrutura, programação e desenvolvimento de soluções inteligentes.
 
 ---
-
 ## 📫 Contato
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:igorleaovieira66@gmail.com)
