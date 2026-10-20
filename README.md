@@ -29,7 +29,7 @@ Sou estudante de tecnologia com foco em programação, inteligência artificial 
 
 | Projeto | Descrição | Link |
 |---|---|---|
-| 🤖 Chatbot Educacional | Chatbot para auxiliar no aprendizado de programação, com explicações e exemplos de código. | [Ver repositório](https://github.com/IgorLeaoVieira/chatbot-educacional-python) |
+| 🤖 Chatbot Educacional | Chatbot para auxiliar no aprendizado de programação, com explicações e exemplos de código.
 | 📊 Boletim Escolar | Sistema simples de gestão escolar em Python. | [Ver repositório](https://github.com/IgorLeaoVieira/boletim-escolar-python) |
 | 🧮 Calculadora | Calculadora desenvolvida em Python.
 | 🔤 Caça-palavras | Jogo de caça-palavras em Python.
