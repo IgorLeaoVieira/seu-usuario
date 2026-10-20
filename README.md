@@ -27,12 +27,14 @@ Sou estudante de tecnologia com foco em programação, inteligência artificial 
 
 ## 🚀 Projetos em Destaque
 
-| Projeto | Descrição | Link |
-|---|---|---|
-| 🤖 Chatbot Educacional | Chatbot para auxiliar no aprendizado de programação, com explicações e exemplos de código.
-| 📊 Boletim Escolar | Sistema simples de gestão escolar em Python. | [Ver repositório](https://github.com/IgorLeaoVieira/boletim-escolar-python) |
-| 🧮 Calculadora | Calculadora desenvolvida em Python.
-| 🔤 Caça-palavras | Jogo de caça-palavras em Python.
+| Projeto | Descrição |
+|---|---|
+| 🤖 Chatbot Educacional | Chatbot para auxiliar no aprendizado de programação. |
+| 📊 Boletim Escolar | Sistema simples de gestão escolar em Python. |
+| 🧮 Calculadora | Calculadora desenvolvida em Python. |
+| 🔤 Caça-palavras | Jogo de caça-palavras em Python. |
+
+> Os repositórios destes projetos estão sendo organizados e serão publicados em breve.
 
 ---
 
@@ -43,6 +45,5 @@ Construir uma carreira sólida em tecnologia, com foco em infraestrutura, progra
 ---
 
 ## 📫 Contato
-
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:igorleaovieira66@gmail.com)
