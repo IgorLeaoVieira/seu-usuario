@@ -29,7 +29,7 @@ Sou estudante de tecnologia com foco em programação, inteligência artificial 
 
 | Projetos | Descrição |
 |---|---|
-| 🖥️ Meu Site | Site em HTML-CSS-JS. |
+| 🖥️ Meu Site | Site em HTML-CSS-JavaScript. |
 | 📊 Boletim Escolar | Sistema simples de gestão escolar em Python. |
 | 🤖 Chatbot Educacional | Chatbot para auxiliar no aprendizado de programação. |
 | 🧮 Calculadora | Calculadora desenvolvida em Python. |
